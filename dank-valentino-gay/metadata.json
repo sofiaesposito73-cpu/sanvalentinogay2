@@ -1,0 +1,7 @@
+{
+  "name": "Dank Valentino 2000",
+  "description": "A high-chaos, low-quality Y2K style meme website for friends featuring games, feet emojis, and Berlin adventures.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
